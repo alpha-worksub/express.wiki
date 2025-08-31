@@ -6,6 +6,10 @@ Explain its purpose, core features, and intended audience.
 
 ---
 
+## Quick Start Tips
+aaa
+---
+
 ## Installation
 Step-by-step instructions on how to install and set up the project.  
 Include prerequisites, dependencies, and system requirements.
