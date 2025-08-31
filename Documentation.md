@@ -6,6 +6,7 @@ Explain its purpose, core features, and intended audience.
 
 ---
 
+## Quick Start Tips
 
 ---
 
